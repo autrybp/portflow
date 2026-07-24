@@ -2,6 +2,14 @@
 
 All notable changes to PortFlow are documented here.
 
+## [1.0.1] - 2026-07-24
+
+### Changed
+
+- Relicensed PortFlow under the GNU General Public License version 3
+  (`GPL-3.0-only`) for this and future releases.
+- Updated project and public documentation to describe the GPL v3 terms.
+
 ## [1.0.0] - 2026-07-24
 
 ### Added

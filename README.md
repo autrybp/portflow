@@ -79,4 +79,8 @@ issues, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
 
 ## License
 
-PortFlow is available under the [MIT License](LICENSE).
+PortFlow is free software licensed under the
+[GNU General Public License version 3](LICENSE) (`GPL-3.0-only`). You may use,
+study, modify, and redistribute it under the GPL v3 terms. Distributed and
+modified versions must preserve the same freedoms and provide corresponding
+source code as required by the license.
